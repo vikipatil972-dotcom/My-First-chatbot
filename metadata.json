@@ -1,0 +1,7 @@
+{
+  "name": "ACET Chikhali Smart Assistant",
+  "description": "An advanced AI-powered chatbot for Anuradha College of Engineering and Technology, Chikhali, featuring real-time voice interaction and campus information.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
